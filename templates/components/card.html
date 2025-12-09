@@ -1,0 +1,10 @@
+{% macro card(title, content, link=None) %}
+<div class="card">
+    <h3>{{ title }}</h3>
+    <p>{{ content }}</p>
+    {% if link %}
+    <a href="{{ link }}">Leer más</a>
+    {% endif %}
+</div>
+{% endmacro %}
+

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "components/macros.html" import card, post %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    {{ post(
+    title="Introducción a la Teoría de Conjuntos",
+    author="Efrén Jiménez",
+    date="8 de Diciembre, 2025",
+    content="
+    <h3>¿Qué es un conjunto?</h3>
+    <p>Un conjunto es una colección bien definida de objetos distintos, considerados como un objeto en sí mismo.</p>
+
+    <h4>Notación básica:</h4>
+    <ul>
+        <li><strong>A = {1, 2, 3, 4, 5}</strong> - Conjunto por extensión</li>
+        <li><strong>B = {x | x es un número par}</strong> - Conjunto por comprensión</li>
+    </ul>
+
+    <h4>Operaciones fundamentales:</h4>
+    <p><strong>Unión (∪):</strong> A ∪ B contiene todos los elementos de A y B</p>
+    <p><strong>Intersección (∩):</strong> A ∩ B contiene elementos que están en ambos conjuntos</p>
+    <p><strong>Diferencia (−):</strong> A − B contiene elementos de A que no están en B</p>
+    ",
+    tags=["Matemáticas", "Teoría de Conjuntos", "Álgebra"]
+    ) }}
+
+    {{ post(
+    title="Propiedades de los Conjuntos",
+    author="Efrén Jiménez",
+    date="8 de Diciembre, 2025",
+    content="
+    <h3>Leyes de De Morgan</h3>
+    <p>Las leyes de De Morgan relacionan la unión, intersección y complemento:</p>
+    <ul>
+        <li>(A ∪ B)' = A' ∩ B'</li>
+        <li>(A ∩ B)' = A' ∪ B'</li>
+    </ul>
+    ",
+    tags=["Matemáticas", "Lógica"]
+    ) }}
+</div>
+{% endblock %}

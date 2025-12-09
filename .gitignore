@@ -1,0 +1,4 @@
+**/__pycache__/
+math_courses_env/
+
+.env
